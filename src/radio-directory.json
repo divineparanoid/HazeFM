@@ -1,0 +1,8 @@
+{
+  "mirrors": [
+    "https://de1.api.radio-browser.info",
+    "https://de2.api.radio-browser.info",
+    "https://nl1.api.radio-browser.info"
+  ],
+  "search": "/json/stations/search?tag=lofi&hidebroken=true&order=clickcount&reverse=true&limit=40"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "chillhop",
+    "name": "I Love Chillhop",
+    "source": "https://streams.ilovemusic.de/iloveradio17.mp3",
+    "kind": "stream"
+  },
+  {
+    "id": "night",
+    "name": "Night Wave",
+    "source": "/audio/night.mp3",
+    "kind": "loop"
+  },
+  {
+    "id": "morning",
+    "name": "First Light",
+    "source": "/audio/morning.mp3",
+    "kind": "loop"
+  },
+  {
+    "id": "rain",
+    "name": "After the Rain",
+    "source": "/audio/rain.mp3",
+    "kind": "loop"
+  }
+]
