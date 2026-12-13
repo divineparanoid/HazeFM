@@ -30,7 +30,7 @@ pub async fn search_lofi_stations() -> Result<Vec<RadioStation>, String> {
         .with_no_client_auth();
     let client = reqwest::Client::builder()
         .tls_backend_preconfigured(tls)
-        .user_agent(concat!("Haze/", env!("CARGO_PKG_VERSION")))
+        .user_agent(concat!("TapeFM/", env!("CARGO_PKG_VERSION")))
         .timeout(std::time::Duration::from_secs(5))
         .build()
         .map_err(|error| error.to_string())?;

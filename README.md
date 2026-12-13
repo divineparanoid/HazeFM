@@ -1,6 +1,6 @@
-# HazeFM
+# TapeFM
 
-Haze is a lo-fi radio player built with Tauri, Rust, and TypeScript. It finds live stations through [Radio Browser](https://docs.radio-browser.info/) and includes three offline mixes.
+TapeFM is a lo-fi radio player built with Tauri, Rust, and TypeScript. It finds live stations through [Radio Browser](https://docs.radio-browser.info/) and includes three offline mixes.
 
 ## Development
 

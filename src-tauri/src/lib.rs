@@ -18,5 +18,5 @@ pub fn run() {
             open_github
         ])
         .run(tauri::generate_context!())
-        .expect("failed to start Haze");
+        .expect("failed to start TapeFM");
 }

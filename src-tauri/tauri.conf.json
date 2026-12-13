@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Haze",
+  "productName": "TapeFM",
   "version": "0.1.0",
   "identifier": "com.cursedblessed.lofiradio",
   "build": {
@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Haze",
+        "title": "TapeFM",
         "width": 460,
         "height": 820,
         "minWidth": 320,
